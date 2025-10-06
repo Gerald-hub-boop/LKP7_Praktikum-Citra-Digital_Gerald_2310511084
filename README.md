@@ -1,0 +1,1 @@
+# LKP7_Praktikum-Citra-Digital_Gerald_2310511084
